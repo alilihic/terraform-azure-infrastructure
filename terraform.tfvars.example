@@ -1,0 +1,10 @@
+# Example tfvars — copy to terraform.tfvars and customise
+prefix      = "myapp"
+environment = "dev"
+location    = "westeurope"
+
+vnet_address_space = "10.0.0.0/16"
+app_subnet_prefix  = "10.0.1.0/24"
+data_subnet_prefix = "10.0.2.0/24"
+
+app_service_sku = "B2"
