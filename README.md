@@ -1,4 +1,4 @@
-# terraform-azure-infrastructure
+# Modular Terraform for Azure VNet, NSGs, Key Vault and Log Analytics
 
 Production-grade Azure infrastructure using Terraform. Deploys a fully networked, secure application environment with VNet isolation, managed identity, Key Vault integration, and App Service.
 
